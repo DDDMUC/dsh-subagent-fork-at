@@ -54,7 +54,7 @@ it reports `openTurnStartSeq: null`; the real projection still answers every oth
 other session. `forkPoint` then takes the `session.seq` branch, which the ALS scope caps to
 `boundary + 1`, giving `at: boundary` to `Session.readonlyView().fork(...)`.
 
-Verified live on 0.4.1-alpha.1 (2026-12-31): `subagent_fork_at(at=1)` returned
+Verified live on 0.4.1-alpha.1 (2026-12-31) and 0.4.1-alpha.2 (2027-01-01): `subagent_fork_at(at=1)` returned
 `agent-1 after turn 1 (event seq 57)` and the child's persisted session has exactly one inherited
 `turn/end` at seq 57, followed by its own `subagent/descriptor` (`provider: fork-at`).
 
