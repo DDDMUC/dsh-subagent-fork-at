@@ -107,11 +107,24 @@ ELECTRON_RUN_AS_NODE=1 "$DSH_NODE_EXECUTABLE" preflight.cjs
 
 ## Install
 
+From GitHub (DSH accepts pnpm's `github:` shorthand):
+
+```
+dsh plugin --profile <profile> add github:DDDMUC/dsh-subagent-fork-at
+```
+
+Or install this directory as a local bundle, for development:
+
 ```
 dsh plugin --profile <profile> add <absolute path to this directory>
 ```
 
-or **Plugins → Add plugin** in the desktop UI. Restart the host after installing.
+**Plugins → Add plugin** in the desktop UI accepts the same install spec. Restart the host
+after installing.
+
+The profile must allow delegation: the `subagent` plugin's `maxDepth` setting has to be at
+least 1. With `maxDepth: 0` every delegation tool, including `subagent_fork_at`, is refused
+by the harness with `subagent depth 1 exceeds maxDepth 0`.
 
 If this bundle was ever disabled, `install_bundle` re-links the package but leaves the existing
 profile row `disabled: true`, so the plugin loads as `enabled: false, fiberPhase: null` and no
