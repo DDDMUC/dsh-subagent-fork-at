@@ -1,6 +1,6 @@
 {
   "name": "dsh-subagent-fork-at",
-  "version": "0.1.0",
+  "version": "0.0.1",
   "description": "DeepSeek Harness plugin: delegate to a subagent forked from any completed turn (not only the latest one).",
   "type": "module",
   "main": "index.js",
