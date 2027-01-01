@@ -1,0 +1,38 @@
+{
+  "name": "dsh-subagent-fork-at",
+  "version": "0.1.0",
+  "description": "DeepSeek Harness plugin: delegate to a subagent forked from any completed turn (not only the latest one).",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "fork-scope.js",
+    "fork-seed.js",
+    "selection.js",
+    "preflight.cjs",
+    "verify-seed.cjs",
+    "cordis.patch.yml",
+    "README.md"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/DDDMUC/dsh-subagent-fork-at.git"
+  },
+  "homepage": "https://github.com/DDDMUC/dsh-subagent-fork-at#readme",
+  "bugs": {
+    "url": "https://github.com/DDDMUC/dsh-subagent-fork-at/issues"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.4.1-alpha.1"
+    },
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  }
+}
