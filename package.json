@@ -16,7 +16,8 @@
     "preflight.cjs",
     "verify-seed.cjs",
     "cordis.patch.yml",
-    "README.md"
+    "README.md",
+    "docs"
   ],
   "license": "MIT",
   "repository": {
